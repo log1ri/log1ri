@@ -67,6 +67,3 @@ Full Stack internship project for centralized OCR service monitoring and managem
 
 ---
 
-## 📊 GitHub
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=log1ri&layout=compact&hide_border=true" alt="Top Languages" />
