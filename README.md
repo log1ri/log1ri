@@ -9,6 +9,7 @@ I build backend services, REST APIs, real-time systems, automated data pipelines
 - 📍 Based in Bangkok, Thailand
 - 💼 Open to Backend Developer and Full Stack Developer opportunities
 - ✉️ Contact: [feldekper@gmail.com](mailto:feldekper@gmail.com)
+- 🔗 LinkedIn: [Thunyathep Kullapatsangtong](https://www.linkedin.com/in/thunyathep-kullapatsangtong-a60bb7338/)
 - 🌱 Currently exploring Go, Cloud Infrastructure, and AI Integration
 - 💬 I still believe `console.log()` is one of the most powerful debugging tools ever created. 🪄
 
@@ -41,7 +42,10 @@ I build backend services, REST APIs, real-time systems, automated data pipelines
 ## 🚀 Featured Projects
 
 ### Centralized License Plate Recognition Platform
+
 Centralized OCR/LPR platform combining backend services, infrastructure, and AI processing.
+
+**Repositories:** [🖥️ Backend & Web Platform](https://github.com/log1ri/ai-back-office) · [🤖 AI Processing Service](https://github.com/log1ri/fastapi-lpr)
 
 - Built backend services with **NestJS, TypeScript, MongoDB Atlas, REST APIs, RBAC, and WebSocket**
 - Containerized and deployed services using **Docker and DigitalOcean**
@@ -49,7 +53,7 @@ Centralized OCR/LPR platform combining backend services, infrastructure, and AI 
 - Achieved **>95% recognition accuracy** with approximately **2.9s end-to-end processing**
 - Deployed for real-world use at RMUTP
 
-### Automated Hotel Review Analytics Pipeline
+### [Automated Hotel Review Analytics Pipeline](https://github.com/log1ri/Hotel-reviews-scraping-and-analysis)
 Automated cloud data pipeline for collecting and analyzing hotel reviews.
 
 - **Apify → Python/Pandas → BigQuery → Data Studio**
