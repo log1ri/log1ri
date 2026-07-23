@@ -9,7 +9,7 @@ I build backend services, REST APIs, real-time systems, automated data pipelines
 - 📍 Based in Bangkok, Thailand
 - 💼 Open to Backend Developer and Full Stack Developer opportunities
 - ✉️ Contact: [feldekper@gmail.com](mailto:feldekper@gmail.com)
-- 🔗 LinkedIn: [Thunyathep Kullapatsangtong](https://www.linkedin.com/in/thunyathep-kullapatsangtong-a60bb7338/)
+- 🔗 LinkedIn: [Thunyathep Kullapatsangtong](https://www.linkedin.com/in/thunyathep-kullapatsangtong/)
 - 🌱 Currently exploring Go, Cloud Infrastructure, and AI Integration
 - 💬 I still believe `console.log()` is one of the most powerful debugging tools ever created. 🪄
 
